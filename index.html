@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexandre Willians | Desenvolvedor Full Stack</title>
+    <meta name="description"
+        content="Portfólio pessoal de Alexandre Willians, desenvolvedor Full Stack e estudante de ADS. Projetos, tecnologias que uso e um pouco da minha trajetória.">
+    <meta name="author" content="Alexandre Willians">
+    <meta name="theme-color" content="#0A0A0B">
+
+    <meta property="og:type" content="profile">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Alexandre Willians | Desenvolvedor Full Stack">
+    <meta property="og:description" content="Portfólio pessoal: projetos, stack e trajetória.">
+    <meta property="og:image" content="img/perfil.webp">
+
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A0A0B'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='30' fill='%23C8F560'%3E%7B%7D%3C/text%3E%3C/svg%3E">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <script>document.documentElement.classList.add("js");</script>
+</head>
+
+<body>
+
+    <a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
+
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#inicio" class="logo" aria-label="Início">
+                <span class="logo-brace">{</span>aw<span class="logo-brace">}</span>
+            </a>
+
+            <nav class="nav" id="nav" aria-label="Menu principal">
+                <a href="#sobre">Sobre</a>
+                <a href="#stack">Stack</a>
+                <a href="#trajetoria">Trajetória</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <a class="btn btn-sm header-cta" target="_blank" rel="noopener noreferrer"
+                href="https://www.linkedin.com/in/alexandre-willians-da-silva">
+                <i class="fa-brands fa-linkedin-in"></i> LinkedIn
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+                <span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main id="conteudo">
+
+        <!-- INÍCIO -->
+        <section class="hero" id="inicio">
+            <div class="container hero-grid">
+
+                <div class="hero-text">
+                    <p class="eyebrow reveal"><span class="dot"></span> Full Stack · Estudante de ADS</p>
+
+                    <h1 class="reveal">
+                        Olá, eu sou<br>
+                        <span class="name">Alexandre Willians.</span>
+                    </h1>
+
+                    <p class="lead reveal">
+                        Sou desenvolvedor <strong>Full Stack</strong> e gosto de construir coisas para a web, do
+                        layout ao banco de dados. Aqui reúno os projetos que fiz, as tecnologias que uso e um
+                        pouco do meu caminho na programação.
+                    </p>
+
+                    <div class="hero-actions reveal">
+                        <a href="#projetos" class="btn">Ver projetos <i class="fa-solid fa-arrow-down"></i></a>
+                        <a href="#sobre" class="btn btn-ghost">Sobre mim</a>
+                    </div>
+
+                    <ul class="hero-social reveal" aria-label="Redes">
+                        <li><a href="https://github.com/alexwill07" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a></li>
+                        <li><a href="https://www.linkedin.com/in/alexandre-willians-da-silva" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                        <li><a href="mailto:alexandrewillsilvaa04@gmail.com" aria-label="E-mail"><i class="fa-solid fa-envelope"></i></a></li>
+                    </ul>
+                </div>
+
+                <!-- Cartão de código -->
+                <div class="code-card reveal" aria-label="Resumo do perfil em forma de código C#">
+                    <div class="code-bar">
+                        <span class="win r"></span><span class="win y"></span><span class="win g"></span>
+                        <span class="code-file">Alexandre.cs</span>
+                    </div>
+<pre class="code"><code><span class="k">public class</span> <span class="t">Alexandre</span> : <span class="t">Desenvolvedor</span>
+{
+    <span class="k">public string</span> Cargo => <span class="s">"Full Stack"</span>;
+    <span class="k">public string</span> Curso => <span class="s">"ADS"</span>;
+
+    <span class="k">public string</span>[] Front =
+        { <span class="s">"HTML"</span>, <span class="s">"CSS"</span>, <span class="s">"JavaScript"</span> };
+    <span class="k">public string</span>[] Back =
+        { <span class="s">"C#"</span>, <span class="s">"ASP.NET MVC"</span>, <span class="s">"SQL Server"</span> };
+
+    <span class="k">public void</span> <span class="f">Dia</span>()
+    {
+        <span class="k">while</span> (<span class="k">true</span>)
+            <span class="f">Estudar</span>()
+                .<span class="f">Praticar</span>()
+                .<span class="f">Construir</span>();<span class="cursor" aria-hidden="true"></span>
+    }
+}</code></pre>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- FAIXA DE TECNOLOGIAS -->
+        <div class="marquee" aria-hidden="true">
+            <div class="marquee-track">
+                <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>C#</span><span>ASP.NET MVC</span><span>SQL Server</span><span>Git</span><span>GitHub</span>
+                <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>C#</span><span>ASP.NET MVC</span><span>SQL Server</span><span>Git</span><span>GitHub</span>
+            </div>
+        </div>
+
+        <!-- SOBRE -->
+        <section class="section" id="sobre">
+            <div class="container about-grid">
+
+                <figure class="about-photo reveal">
+                    <img src="img/perfil.webp" width="840" height="1120" alt="Foto de Alexandre Willians" loading="lazy">
+                    <figcaption><i class="fa-solid fa-code"></i> Frontend + Backend</figcaption>
+                </figure>
+
+                <div class="about-text">
+                    <p class="label reveal">01 — Sobre mim</p>
+                    <h2 class="reveal">Código limpo do lado de fora <em>e</em> do lado de dentro.</h2>
+
+                    <p class="reveal">
+                        Sou desenvolvedor Full Stack e estudante de <strong>Análise e Desenvolvimento de Sistemas</strong>.
+                        Atuo na área de desenvolvimento de software trabalhando com HTML, CSS, JavaScript, C#,
+                        ASP.NET MVC, SQL Server e Git.
+                    </p>
+                    <p class="reveal">
+                        No <strong>frontend</strong>, crio interfaces responsivas e intuitivas. No <strong>backend</strong>,
+                        desenvolvo regras de negócio, integrações e consultas em banco de dados. Meu objetivo é entregar
+                        aplicações bem estruturadas, performáticas e agradáveis de usar.
+                    </p>
+
+                    <ul class="facts reveal">
+                        <li><span class="fact-num">5</span><span>projetos publicados neste portfólio</span></li>
+                        <li><span class="fact-num">2</span><span>lados do código: front e back</span></li>
+                        <li><span class="fact-num">100%</span><span>dos sites responsivos</span></li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- STACK -->
+        <section class="section section-alt" id="stack">
+            <div class="container">
+                <div class="section-head">
+                    <p class="label reveal">02 — Stack</p>
+                    <h2 class="reveal">Ferramentas que uso no dia a dia</h2>
+                </div>
+
+                <div class="bento">
+                    <article class="bento-card big reveal">
+                        <i class="fa-solid fa-display bento-icon"></i>
+                        <h3>Frontend</h3>
+                        <p>Interfaces responsivas, acessíveis e rápidas, escritas à mão, sem peso desnecessário.</p>
+                        <ul class="chips">
+                            <li><i class="fa-brands fa-html5"></i> HTML5</li>
+                            <li><i class="fa-brands fa-css3-alt"></i> CSS3</li>
+                            <li><i class="fa-brands fa-js"></i> JavaScript</li>
+                        </ul>
+                    </article>
+
+                    <article class="bento-card big reveal">
+                        <i class="fa-solid fa-server bento-icon"></i>
+                        <h3>Backend</h3>
+                        <p>Regras de negócio, integrações e aplicações web sob medida no ecossistema .NET.</p>
+                        <ul class="chips">
+                            <li><i class="fa-solid fa-hashtag"></i> C#</li>
+                            <li><i class="fa-brands fa-microsoft"></i> ASP.NET MVC</li>
+                        </ul>
+                    </article>
+
+                    <article class="bento-card reveal">
+                        <i class="fa-solid fa-database bento-icon"></i>
+                        <h3>Dados</h3>
+                        <p>Modelagem e consultas em SQL Server.</p>
+                    </article>
+
+                    <article class="bento-card reveal">
+                        <i class="fa-brands fa-git-alt bento-icon"></i>
+                        <h3>Versionamento</h3>
+                        <p>Git e GitHub em todos os projetos.</p>
+                    </article>
+
+                    <article class="bento-card reveal">
+                        <i class="fa-solid fa-rocket bento-icon"></i>
+                        <h3>Publicação</h3>
+                        <p>Deploy na Vercel e no GitHub Pages.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- TRAJETÓRIA -->
+        <section class="section" id="trajetoria">
+            <div class="container">
+                <div class="section-head">
+                    <p class="label reveal">03 — Trajetória</p>
+                    <h2 class="reveal">Meu caminho até aqui</h2>
+                </div>
+
+                <ol class="timeline">
+                    <li class="reveal">
+                        <span class="tl-icon"><i class="fa-solid fa-seedling"></i></span>
+                        <div>
+                            <span class="tl-tag">O começo</span>
+                            <h3>Primeiro projeto no ar</h3>
+                            <p>O Will Cars, um catálogo de carros feito com HTML, CSS e JavaScript, foi onde comecei a transformar estudo em projeto publicado.</p>
+                        </div>
+                    </li>
+                    <li class="reveal">
+                        <span class="tl-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+                        <div>
+                            <span class="tl-tag">Formação</span>
+                            <h3>Análise e Desenvolvimento de Sistemas</h3>
+                            <p>Na faculdade, venho aprofundando a base: lógica, banco de dados, engenharia de software e boas práticas.</p>
+                        </div>
+                    </li>
+                    <li class="reveal">
+                        <span class="tl-icon"><i class="fa-solid fa-hand-holding-heart"></i></span>
+                        <div>
+                            <span class="tl-tag">Projeto social</span>
+                            <h3>Adote um Amigo</h3>
+                            <p>Site para incentivar a adoção responsável de pets, pensado para ser simples de usar por qualquer pessoa, inclusive no celular.</p>
+                        </div>
+                    </li>
+                    <li class="reveal">
+                        <span class="tl-icon"><i class="fa-solid fa-briefcase"></i></span>
+                        <div>
+                            <span class="tl-tag">Hoje</span>
+                            <h3>Desenvolvimento de software</h3>
+                            <p>Atuo na área com C#, ASP.NET MVC e SQL Server, cuidando de interfaces, regras de negócio e consultas ao banco.</p>
+                        </div>
+                    </li>
+                    <li class="reveal">
+                        <span class="tl-icon"><i class="fa-solid fa-arrow-trend-up"></i></span>
+                        <div>
+                            <span class="tl-tag">Sempre</span>
+                            <h3>Aprendendo e construindo</h3>
+                            <p>Cada projeto novo é uma desculpa para testar uma ideia, melhorar o código e aprender algo diferente.</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- PROJETOS -->
+        <section class="section section-alt" id="projetos">
+            <div class="container">
+                <div class="section-head with-filter">
+                    <div>
+                        <p class="label reveal">04 — Projetos</p>
+                        <h2 class="reveal">Projetos que construí</h2>
+                    </div>
+
+                    <div class="filters reveal" role="group" aria-label="Filtrar projetos">
+                        <button class="filter active" data-filter="todos" aria-pressed="true">Todos</button>
+                        <button class="filter" data-filter="landing" aria-pressed="false">Landing pages</button>
+                        <button class="filter" data-filter="outros" aria-pressed="false">Outros</button>
+                    </div>
+                </div>
+
+                <div class="projects">
+
+                    <article class="project featured reveal" data-cat="landing">
+                        <a class="project-img" href="https://barbearia-site-delta.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                            <img src="img/barbearia.webp" width="1280" height="853" alt="" loading="lazy">
+                        </a>
+                        <div class="project-body">
+                            <span class="tag">Landing page</span>
+                            <h3>Barbearia Premium</h3>
+                            <p>Landing page de barbearia com identidade visual marcante, layout responsivo e foco em carregar rápido.</p>
+                            <div class="project-foot">
+                                <span class="stack-line">HTML · CSS · JS</span>
+                                <a href="https://barbearia-site-delta.vercel.app/" target="_blank" rel="noopener noreferrer" class="link">Ver site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project reveal" data-cat="landing">
+                        <a class="project-img" href="https://salao-de-beleza-jade.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                            <img src="img/salaoDeBeleza.webp" width="1280" height="853" alt="" loading="lazy">
+                        </a>
+                        <div class="project-body">
+                            <span class="tag">Landing page</span>
+                            <h3>Studio Essence</h3>
+                            <p>Página de um estúdio de beleza onde explorei um visual mais elegante e sofisticado.</p>
+                            <div class="project-foot">
+                                <span class="stack-line">HTML · CSS · JS</span>
+                                <a href="https://salao-de-beleza-jade.vercel.app/" target="_blank" rel="noopener noreferrer" class="link">Ver site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project reveal" data-cat="landing">
+                        <a class="project-img" href="https://projeto-padaria-orcin.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                            <img src="img/padaria.webp" width="1280" height="853" alt="" loading="lazy">
+                        </a>
+                        <div class="project-body">
+                            <span class="tag">Landing page</span>
+                            <h3>Pão de Cada Dia</h3>
+                            <p>Site de padaria artesanal com um chatbot interativo feito em JavaScript puro.</p>
+                            <div class="project-foot">
+                                <span class="stack-line">HTML · CSS · JS</span>
+                                <a href="https://projeto-padaria-orcin.vercel.app/" target="_blank" rel="noopener noreferrer" class="link">Ver site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project reveal" data-cat="outros">
+                        <a class="project-img" href="https://ong4patassos.github.io/4-PATAS-SOS/index.html" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                            <img src="img/ong.webp" width="1280" height="853" alt="" loading="lazy">
+                        </a>
+                        <div class="project-body">
+                            <span class="tag">Projeto social</span>
+                            <h3>Adote um Amigo</h3>
+                            <p>Conecta pets a futuros adotantes e incentiva a adoção responsável, simples de navegar pelo celular.</p>
+                            <div class="project-foot">
+                                <span class="stack-line">HTML · CSS · JS</span>
+                                <a href="https://ong4patassos.github.io/4-PATAS-SOS/index.html" target="_blank" rel="noopener noreferrer" class="link">Ver site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project reveal" data-cat="outros">
+                        <a class="project-img" href="https://alexwill07.github.io/primeiro-projeto/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                            <img src="img/carro.webp" width="1280" height="853" alt="" loading="lazy">
+                        </a>
+                        <div class="project-body">
+                            <span class="tag">Catálogo</span>
+                            <h3>Will Cars</h3>
+                            <p>Meu primeiro projeto publicado: um catálogo de carros com navegação entre os modelos.</p>
+                            <div class="project-foot">
+                                <span class="stack-line">HTML · CSS · JS</span>
+                                <a href="https://alexwill07.github.io/primeiro-projeto/" target="_blank" rel="noopener noreferrer" class="link">Ver site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+                <p class="more reveal">
+                    Mais código no <a href="https://github.com/alexwill07" target="_blank" rel="noopener noreferrer">GitHub <i class="fa-brands fa-github"></i></a>
+                </p>
+            </div>
+        </section>
+
+        <!-- CONTATO -->
+        <section class="section contact" id="contato">
+            <div class="container">
+                <p class="label reveal">05 — Contato</p>
+                <h2 class="contact-title reveal">Bora trocar<br><span>uma ideia?</span></h2>
+                <p class="contact-lead reveal">
+                    Quer falar sobre código, tirar uma dúvida sobre algum projeto ou só se conectar?
+                    Vou gostar de conversar.
+                </p>
+
+                <div class="contact-grid">
+                    <a class="contact-card primary reveal" href="https://www.linkedin.com/in/alexandre-willians-da-silva" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                        <div>
+                            <h3>LinkedIn</h3>
+                            <p>Vamos nos conectar.</p>
+                        </div>
+                        <i class="fa-solid fa-arrow-right arrow"></i>
+                    </a>
+
+                    <a class="contact-card reveal" href="https://github.com/alexwill07" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-github"></i>
+                        <div>
+                            <h3>GitHub</h3>
+                            <p>Meus repositórios e projetos.</p>
+                        </div>
+                        <i class="fa-solid fa-arrow-right arrow"></i>
+                    </a>
+
+                    <div class="contact-card reveal">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <h3>E-mail</h3>
+                            <a href="mailto:alexandrewillsilvaa04@gmail.com" class="email">alexandrewillsilvaa04<wbr>@gmail.com</a>
+                        </div>
+                        <button type="button" class="copy" data-email="alexandrewillsilvaa04@gmail.com" aria-label="Copiar e-mail">
+                            <i class="fa-regular fa-copy"></i><span>Copiar</span>
+                        </button>
+                    </div>
+
+                    <a class="contact-card reveal" target="_blank" rel="noopener noreferrer"
+                        href="https://wa.me/5511953630216?text=Ol%C3%A1%2C%20Alexandre!%20Vi%20seu%20portf%C3%B3lio.">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <div>
+                            <h3>WhatsApp</h3>
+                            <p>Para uma conversa rápida.</p>
+                        </div>
+                        <i class="fa-solid fa-arrow-right arrow"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <span class="logo"><span class="logo-brace">{</span>aw<span class="logo-brace">}</span></span>
+            <p>&copy; <span id="ano">2026</span> Alexandre Willians da Silva</p>
+            <a href="#inicio" class="to-top">Voltar ao topo <i class="fa-solid fa-arrow-up"></i></a>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
